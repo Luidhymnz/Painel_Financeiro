@@ -1,276 +1,166 @@
+ <div align="center">
 
-<img width="1672" height="941" alt="Banner Aypingo Finance com Cães" src="https://github.com/user-attachments/assets/f24a51c6-916c-4cea-afbc-7f07bd8b5765" />
+# Painel Financeiro
+
+**Sistema web para gerenciamento e acompanhamento de finanças pessoais.**
+
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+---
+
+## Sobre o projeto
+
+O **Painel Financeiro** é um projeto de desenvolvimento de uma aplicação para gerenciamento de finanças pessoais.
+
+A proposta é oferecer um ambiente simples e organizado no qual o usuário possa registrar suas receitas e despesas, acompanhar seu saldo e visualizar informações que ajudem no controle financeiro.
+
+O desenvolvimento será realizado por etapas. Inicialmente, o foco será construir a estrutura do sistema e suas funcionalidades essenciais em uma aplicação web. Em uma etapa futura, o projeto poderá evoluir para um aplicativo mobile, reutilizando a API e a estrutura de dados desenvolvidas para o sistema.
+
+Este projeto está em desenvolvimento e suas funcionalidades serão implementadas gradualmente.
+
+## Objetivos
+
+- Centralizar o registro de receitas e despesas.
+- Organizar movimentações por categorias.
+- Acompanhar saldos e histórico financeiro.
+- Disponibilizar informações de forma clara.
+- Construir uma base segura e preparada para futuras expansões.
+
+## Funcionalidades planejadas
+
+### Etapa 1 — Estrutura e núcleo financeiro
+
+- [ ] Configuração da aplicação e da API.
+- [ ] Modelagem inicial do banco de dados.
+- [ ] Cadastro, consulta, edição e exclusão de receitas.
+- [ ] Cadastro, consulta, edição e exclusão de despesas.
+- [ ] Organização por categorias.
+- [ ] Cálculo e consulta de saldo.
+
+### Etapa 2 — Usuários e segurança
+
+- [ ] Cadastro e autenticação de usuários.
+- [ ] Perfil e configurações da conta.
+- [ ] Controle de acesso aos dados de cada usuário.
+- [ ] Proteção de credenciais e informações financeiras.
+
+### Etapa 3 — Painel e relatórios
+
+- [ ] Dashboard com resumo financeiro.
+- [ ] Filtros por período e categoria.
+- [ ] Histórico de movimentações.
+- [ ] Gráficos de receitas e despesas.
+- [ ] Relatórios financeiros.
+
+### Etapa 4 — Evolução mobile
+
+- [ ] Planejamento da experiência para dispositivos móveis.
+- [ ] Desenvolvimento de aplicativo mobile.
+- [ ] Integração do aplicativo com a API.
+- [ ] Sincronização dos dados entre as plataformas.
+
+> A versão mobile é uma possibilidade futura. O foco atual é desenvolver e consolidar a aplicação web.
+
+## Tecnologias
+
+| Tecnologia | Utilização |
+|:---|:---|
+| Python | Linguagem principal do Backend |
+| FastAPI | Desenvolvimento da API |
+| PostgreSQL | Banco de dados relacional |
+| DBeaver | Administração e consulta do banco |
+| Git e GitHub | Versionamento e hospedagem do código |
+| VS Code | Ambiente de desenvolvimento |
+
+As tecnologias da interface web e do futuro aplicativo mobile serão definidas conforme a evolução do projeto.
+
+## Arquitetura prevista
+
+A aplicação será organizada em partes com responsabilidades distintas:
+
+- **Frontend:** interface utilizada pelo usuário.
+- **API:** camada de comunicação entre a interface e o Backend.
+- **Backend:** regras de negócio, validações e processamento das operações.
+- **Banco de dados:** armazenamento das informações dos usuários e das movimentações financeiras.
+
+A API será desenvolvida de forma que possa atender à aplicação web inicialmente e, futuramente, a um aplicativo mobile.
+
+## Estrutura atual do projeto
+
+```text
+Painel_financeiro/
+├── backend/
+│   └── main.py
+├── venv/
+└── README.md
+```
+
+A estrutura será ampliada conforme novas funcionalidades forem implementadas.
+
+O ambiente virtual (`venv`) é utilizado localmente e não deve ser enviado ao repositório.
+
+## Como executar
+
+As instruções serão completadas à medida que a aplicação estiver pronta para execução. No momento, o projeto está na etapa inicial de configuração do ambiente e construção da API.
+
+### Preparação do ambiente
+
+1. Clone o repositório.
+2. Acesse a pasta do projeto.
+3. Crie e ative um ambiente virtual.
+4. Instale as dependências necessárias.
+
+**Exemplo no Windows (PowerShell):**
+
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install fastapi uvicorn
+```
+
+Quando a primeira rota estiver implementada, a aplicação poderá ser iniciada a partir da pasta raiz com:
+
+```bash
+uvicorn backend.main:app --reload
+```
+
+A documentação interativa da API ficará disponível em:
+
+`http://127.0.0.1:8000/docs`
+
+Enquanto o servidor estiver em execução.
+
+## Segurança e privacidade
+
+Como o sistema lidará com informações financeiras, segurança será considerada desde o início do desenvolvimento.
+
+Entre os pontos previstos estão:
+
+- Autenticação e autorização de usuários.
+- Senhas armazenadas com algoritmos de hash apropriados.
+- Validação dos dados recebidos pela API.
+- Separação dos dados por usuário.
+- Proteção das informações durante a comunicação.
+
+Esses mecanismos serão estudados e implementados nas etapas apropriadas.
+
+## Status do desenvolvimento
+
+O projeto está em fase inicial. Até o momento, foram definidos o objetivo, as tecnologias principais e a estrutura inicial do Backend, além dos primeiros estudos de Python, FastAPI, rotas e métodos HTTP.
+
+As funcionalidades descritas neste README representam o planejamento e ainda não devem ser consideradas implementadas.
+
+---
 
 <div align="center">
 
-# 🐶 AYPINGO FINANCE
+**Painel Financeiro**
 
-**Seu dinheiro organizado. Suas decisões mais inteligentes.**
-
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/Database-SQL-lightgrey?style=for-the-badge&logo=postgresql&logoColor=white)
-![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+*Projeto pessoal de desenvolvimento de software.*
 
 </div>
-
----
-
-## 📌 Sobre o Projeto
-
-O **AYPINGO FINANCE** é uma solução de gestão financeira pessoal projetada para transformar dados brutos de movimentações bancárias em inteligência de consumo. 
-
-Mais do que uma simples planilha de gastos, a plataforma une a robustez do **Python** e bancos de dados relacionais (**SQL**) com o poder da **Inteligência Artificial** para identificar padrões, prever cenários e auxiliar na tomada de decisões financeiras estratégicas.
-
----
-
-## ✨ Funcionalidades e Roadmap
-
-O desenvolvimento está dividido em etapas evolutivas, partindo do núcleo transacional até a camada de inteligência artificial:
-
-### Fase 1: Núcleo Financeiro (Core)
-- [ ] **Gestão de Fluxo de Caixa:** Registro completo (CRUD) de receitas e despesas.
-- [ ] **Categorização Inteligente:** Organização estruturada por centros de custo e tipos de gasto.
-- [ ] **Controle de Saldo:** Consulta em tempo real de balanço mensal e histórico detalhado.
-
-### Fase 2: Análise e Visualização
-- [ ] **Relatórios Gerenciais:** Consolidação de dados por período.
-- [ ] **Mapeamento de Consumo:** Distribuição percentual de gastos por categoria.
-- [ ] **Diagnóstico de Hábitos:** Identificação de gargalos financeiros e oportunidades de economia.
-
-### Fase 3: Inteligência Artificial
-- [ ] **Análise Preditiva:** Projeções de orçamento baseadas no histórico do usuário.
-- [ ] **Assistente Financeiro Virtual:** Recomendações personalizadas e alertas proativos via IA.
-
----
-
-## 🛠️ Stack Tecnológica
-
-* **Backend & Lógica de Negócio:** Python
-* **Persistência & Modelagem de Dados:** SQL / Banco de Dados Relacional
-* **Inteligência Artificial:** Modelos de análise de dados e processamento de linguagem natural (em planejamento)
-* **UI/UX & Identidade Visual:** Figma (prototipação de interfaces e design de avatares)
-
----
-
-## 📂 Arquitetura do Projeto
-
-O repositório segue uma estrutura modular voltada para escalabilidade, facilidade de manutenção e boas práticas de engenharia de software:
-
-```text
-aypingo-finance/
-├── assets/          # Identidade visual, avatares e protótipos (Figma)
-├── database/        # Scripts SQL, migrations e modelagem do banco
-├── src/
-│   ├── controllers/ # Regras de negócio e fluxo da aplicação
-│   ├── models/      # Entidades e comunicação com o banco de dados
-│   ├── services/    # Integrações externas e módulos de IA
-│   └── utils/       # Funções auxiliares, validadores e formatadores
-├── tests/           # Testes unitários e de integração
-├── .gitignore       # Arquivos ignorados pelo controle de versão
-└── README.md        # Documentação principal do projeto
-
- <div align="center">
-
-# 🐶 AYPINGO FINANCE
-
-**Seu dinheiro organizado. Suas decisões mais inteligentes.**
-
-![Status](https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/Database-SQL-lightgrey?style=for-the-badge&logo=postgresql&logoColor=white)
-![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
-
----
-
-## 📌 Sobre o Projeto
-
-O **AYPINGO FINANCE** é uma solução de gestão financeira pessoal projetada para transformar dados brutos de movimentações bancárias em inteligência de consumo.
-
-Mais do que uma simples planilha de gastos, a plataforma une a robustez do **Python** e bancos de dados relacionais (**SQL**) com o poder da **Inteligência Artificial** para identificar padrões, prever cenários e auxiliar na tomada de decisões financeiras estratégicas.
-
-O projeto será desenvolvido como um ecossistema integrado, composto por um **aplicativo próprio**, um **bot financeiro para WhatsApp** e um backend centralizado responsável pelo processamento, armazenamento e análise das informações.
-
-A proposta é proporcionar ao usuário diferentes formas de interação com suas finanças, permitindo tanto o gerenciamento completo por meio de uma interface visual quanto o registro e a consulta de movimentações através de conversas no WhatsApp.
-
----
-
-## 📱 Plataformas e Integrações
-
-O AYPINGO FINANCE contará com três componentes principais que funcionarão de maneira integrada.
-
-### 1. Aplicativo AYPINGO
-
-Interface principal para gerenciamento e acompanhamento da vida financeira.
-
-- **Dashboard Financeiro:** Visão geral de receitas, despesas, saldo e indicadores.
-- **Gestão de Movimentações:** Registro, edição, consulta e exclusão de receitas e despesas.
-- **Controle por Categorias:** Organização dos gastos e identificação dos principais centros de custo.
-- **Planejamento Financeiro:** Definição de metas, limites e acompanhamento orçamentário.
-- **Relatórios Visuais:** Gráficos e indicadores para análise do comportamento financeiro.
-- **Histórico Financeiro:** Consulta detalhada das movimentações.
-
-### 2. AYPINGO Bot — WhatsApp
-
-Assistente financeiro conversacional que permitirá ao usuário interagir com suas finanças diretamente pelo WhatsApp.
-
-- **Registro por Mensagens:** Cadastro de despesas e receitas utilizando linguagem natural.
-- **Consultas Financeiras:** Verificação de saldo, movimentações e gastos por categoria.
-- **Categorização Automática:** Identificação e classificação das despesas.
-- **Alertas e Notificações:** Avisos sobre limites de gastos, metas e movimentações.
-- **Resumos Financeiros:** Relatórios periódicos enviados diretamente pelo WhatsApp.
-- **Assistente Inteligente:** Interação com IA para esclarecer dúvidas e auxiliar no planejamento financeiro.
-
-**Exemplo de interação:**
-
-```text
-Usuário:
-Gastei R$ 35,00 no almoço.
-
-AYPINGO:
-🐶 Despesa registrada com sucesso!
-
-Categoria: Alimentação
-Valor: R$ 35,00
-Tipo: Despesa
-
-Seu histórico financeiro foi atualizado!
-```
-
-*Valores ilustrativos.*
-
-### 3. Backend e Integração Central
-
-O backend será responsável por conectar o aplicativo, o WhatsApp e os serviços de inteligência artificial.
-
-- Processamento das operações financeiras.
-- Validação e armazenamento das movimentações.
-- Gerenciamento de usuários e autenticação.
-- Comunicação entre aplicativo e bot.
-- Integração com serviços de inteligência artificial.
-- Disponibilização de dados para relatórios e análises.
-- Sincronização das informações entre os canais.
-
-**Um único banco de dados:** uma movimentação registrada pelo WhatsApp também estará disponível no aplicativo, e vice-versa.
-
----
-
-## ✨ Funcionalidades e Roadmap
-
-O desenvolvimento está dividido em etapas evolutivas, partindo do núcleo transacional até a camada de inteligência artificial e as diferentes interfaces de acesso.
-
-### Fase 1: Núcleo Financeiro (Core)
-
-- [ ] **Gestão de Fluxo de Caixa:** Registro completo (CRUD) de receitas e despesas.
-- [ ] **Categorização Inteligente:** Organização estruturada por centros de custo e tipos de gasto.
-- [ ] **Controle de Saldo:** Consulta em tempo real de balanço mensal e histórico detalhado.
-- [ ] **Modelagem de Dados:** Estruturação do banco de dados relacional.
-- [ ] **API Financeira:** Desenvolvimento dos serviços responsáveis pelas operações e comunicação entre os componentes.
-
-### Fase 2: Análise e Visualização
-
-- [ ] **Relatórios Gerenciais:** Consolidação de dados por período.
-- [ ] **Mapeamento de Consumo:** Distribuição percentual de gastos por categoria.
-- [ ] **Diagnóstico de Hábitos:** Identificação de gargalos financeiros e oportunidades de economia.
-- [ ] **Dashboard Financeiro:** Visualização de indicadores, gráficos e histórico de movimentações.
-
-### Fase 3: Inteligência Artificial
-
-- [ ] **Análise Preditiva:** Projeções de orçamento baseadas no histórico do usuário.
-- [ ] **Interpretação de Linguagem Natural:** Compreensão de mensagens e solicitações financeiras.
-- [ ] **Categorização Automatizada:** Identificação e classificação de movimentações.
-- [ ] **Assistente Financeiro Virtual:** Recomendações personalizadas e alertas proativos via IA.
-
-### Fase 4: Aplicativo AYPINGO
-
-- [ ] **Interface Mobile:** Desenvolvimento do aplicativo para gerenciamento financeiro.
-- [ ] **Autenticação:** Sistema de acesso e gerenciamento de usuários.
-- [ ] **Integração com Backend:** Comunicação com a API financeira.
-- [ ] **Dashboard Interativo:** Apresentação dos principais indicadores financeiros.
-- [ ] **Sincronização:** Atualização das movimentações entre o aplicativo e o backend.
-
-### Fase 5: AYPINGO Bot — WhatsApp
-
-- [ ] **Integração com WhatsApp:** Conexão com a plataforma oficial WhatsApp Business.
-- [ ] **Registro Conversacional:** Cadastro de receitas e despesas por mensagens.
-- [ ] **Consultas Financeiras:** Consulta de saldo, gastos e categorias.
-- [ ] **Respostas Automatizadas:** Processamento e interpretação das mensagens recebidas.
-- [ ] **Notificações:** Alertas e resumos financeiros periódicos.
-- [ ] **Integração com IA:** Assistente conversacional para interação financeira.
-- [ ] **Sincronização:** Integração completa com o aplicativo e banco de dados central.
-
----
-
-## 🛠️ Stack Tecnológica
-
-* **Backend & Lógica de Negócio:** Python
-* **Persistência & Modelagem de Dados:** SQL / Banco de Dados Relacional
-* **API & Integrações:** API REST (tecnologia a definir)
-* **Aplicativo Mobile:** Tecnologia de desenvolvimento multiplataforma (a definir)
-* **Bot para WhatsApp:** WhatsApp Business Platform / API
-* **Inteligência Artificial:** Modelos de análise de dados e processamento de linguagem natural (em planejamento)
-* **UI/UX & Identidade Visual:** Figma (prototipação de interfaces e design de avatares)
-* **Versionamento:** Git e GitHub
-
----
-
-## 📂 Arquitetura do Projeto
-
-O repositório segue uma estrutura modular voltada para escalabilidade, facilidade de manutenção e boas práticas de engenharia de software.
-
-A organização contempla o núcleo financeiro, os serviços de integração, a comunicação com o WhatsApp e o desenvolvimento do aplicativo.
-
-```text
-aypingo-finance/
-├── assets/              # Identidade visual, avatares e protótipos (Figma)
-│
-├── app/                 # Aplicativo mobile AYPINGO
-│   ├── src/
-│   │   ├── screens/     # Telas e interfaces do aplicativo
-│   │   ├── components/  # Componentes reutilizáveis
-│   │   ├── services/    # Comunicação com a API
-│   │   └── assets/      # Recursos visuais do aplicativo
-│   └── README.md
-│
-├── database/            # Scripts SQL, migrations e modelagem do banco
-│
-├── src/
-│   ├── api/             # Rotas e endpoints da API
-│   ├── controllers/     # Regras de negócio e fluxo da aplicação
-│   ├── models/          # Entidades e comunicação com o banco de dados
-│   ├── services/        # Integrações externas e módulos de IA
-│   ├── integrations/    # Integrações com serviços externos
-│   │   └── whatsapp/    # Bot e comunicação com WhatsApp
-│   └── utils/           # Funções auxiliares, validadores e formatadores
-│
-├── tests/               # Testes unitários e de integração
-│
-├── .gitignore           # Arquivos ignorados pelo controle de versão
-└── README.md            # Documentação principal do projeto
-```
-
----
-
-## 🔐 Segurança e Privacidade
-
-Como o projeto trabalha com informações financeiras pessoais, segurança e privacidade serão requisitos fundamentais.
-
-- [ ] Autenticação e controle de acesso.
-- [ ] Proteção de informações sensíveis.
-- [ ] Validação das operações financeiras.
-- [ ] Armazenamento seguro de credenciais.
-- [ ] Controle de permissões entre usuários.
-- [ ] Proteção da comunicação entre os componentes.
-- [ ] Autorização explícita para operações que alterem dados financeiros.
-
----
-
-## 🚀 Visão de Futuro
-
-O objetivo de longo prazo é transformar o AYPINGO FINANCE em um assistente financeiro pessoal capaz de acompanhar o usuário no cotidiano.
-
-Uma plataforma na qual o usuário não precise abrir uma planilha para entender suas finanças: poderá simplesmente conversar com o AYPINGO pelo WhatsApp, acessar seu aplicativo e receber informações que o ajudem a compreender seus hábitos e tomar decisões melhores.
-
-**AYPINGO FINANCE — Seu dinheiro organizado. Suas decisões mais inteligentes.**
