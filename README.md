@@ -1,8 +1,13 @@
- <div align="center">
+<div align="center">
 
-# Painel Financeiro
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=90&lines=PAINEL+FINANCEIRO" alt="Painel Financeiro" />
 
 **Sistema web para gerenciamento e acompanhamento de finanças pessoais.**
+
+</div>
+
+---
+
 
 ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
