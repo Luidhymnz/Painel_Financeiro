@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from routes import receitas
+from backend.router import receitas, despesas 
 
 app = FastAPI(
     title="Painel Financeiro",
@@ -7,7 +7,11 @@ app = FastAPI(
     version="0.1.0"
 )
 
+
 app.include_router(receitas.router)
+app.include_router(despesas.router)
+
+
 
 @app.get("/inicio")
 def inicio():

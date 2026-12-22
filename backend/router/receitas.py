@@ -15,5 +15,5 @@ def atualizar_receita():
     return "Receita atualizada com sucesso!"
 
 @router.delete("/receita")
-def deletar_receita():
+def delete_receita():
     return "Receita deletada com sucesso!"
